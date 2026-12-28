@@ -19,7 +19,24 @@ The `main` branch is the primary branch of a Git repository. It usually contains
 
 Developers can create other branches from the main branch to work on different features or tasks.
 
-## 4. Types of Branches
+## 4. Master vs Main Branch
+
+Both `master` and `main` are branch names used for the primary branch of a repository.
+
+- `master` was traditionally used as the default branch name.
+- `main` is now commonly used as the default branch name.
+- Both serve the same purpose. There is no functional difference between them.
+- The branch name can be changed according to project requirements.
+
+### Rename the Current Branch
+
+```bash
+git branch -M main
+```
+
+Renames the current branch to `main`. The `-M` option forces the rename if necessary.
+
+## 5. Types of Branches
 
 ### Local Branch
 
@@ -29,7 +46,7 @@ A local branch exists in our local Git repository and is used for development on
 
 A remote-tracking branch represents the state of a branch on a remote repository, such as GitHub, as last fetched by Git.
 
-## 5. Git Branch Commands
+## 6. Git Branch Commands
 
 ### 1. List Local Branches
 
@@ -143,7 +160,7 @@ Example:
 git branch -d feature-login
 ```
 
-## 6. Practical Example
+## 7. Practical Example
 
 Suppose we are developing a website and want to add a login feature.
 
@@ -171,12 +188,14 @@ The `feature-login` branch will have an asterisk (`*`) next to it, showing that 
 
 Now, we can work on the login feature separately without directly changing the `main` branch.
 
-## 7. Important Points
+## 8. Important Points
 
 - A repository can have multiple branches.
 - The `main` branch is usually the primary branch.
+- `master` and `main` are simply different branch names.
 - Creating a branch does not automatically switch to it.
 - `git checkout -b` creates and switches to a new branch.
+- `git switch -c` is a modern alternative for creating and switching branches.
 - `git branch -d` deletes a local branch if it is safely merged.
 - Local branches exist in our local repository.
 - Remote-tracking branches represent branches on a remote repository.
